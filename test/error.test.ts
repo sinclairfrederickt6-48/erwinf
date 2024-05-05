@@ -15,7 +15,7 @@ const writer = new ASTWriter(
     LatestCompilerVersion
 );
 
-test("test identifier",
+test("test error",
 () => {
   const variable1 = new IRVariableDeclare(0, 0, 0, "x")
   variable1.type = new ElementaryType("uint256", "nonpayable");
