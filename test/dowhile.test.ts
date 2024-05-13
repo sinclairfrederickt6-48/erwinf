@@ -1,7 +1,7 @@
 import { ElementaryType} from "../src/type"
 import { IRVariableDeclare } from "../src/declare";
-import { IRIdentifier, IRUnaryOp, IRBinaryOp, IRLiteral } from "../src/expression";
-import { IRDoWhile, IRVariableDeclareStatement, IRBreakStatement } from "../src/statement";
+import { IRIdentifier, IRBinaryOp, IRLiteral } from "../src/expression";
+import { IRDoWhile, IRBreakStatement } from "../src/statement";
 import {
   PrettyFormatter,
   ASTWriter,
@@ -17,7 +17,7 @@ const writer = new ASTWriter(
     LatestCompilerVersion
 );
 
-test("test if",
+test("test do while",
 () => {
   const v1 = new IRVariableDeclare(0, 0, 0, "x")
   v1.type = new ElementaryType("uint256", "nonpayable");
